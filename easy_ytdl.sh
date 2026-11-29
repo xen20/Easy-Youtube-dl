@@ -1,7 +1,5 @@
 #!/bin/sh
 
-# Author: Konstantin Mishin
-
 function usage {
   cat <<HELP
 
